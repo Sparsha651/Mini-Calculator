@@ -1,0 +1,73 @@
+<html>
+    <head>
+        <title>Calculator</title>
+            <style>
+.calci{
+    justify-self: center;
+border-radius: 20px;
+border: 6px solid black; 
+padding: fit-content;
+height: 500px;
+width:340px;
+background-color: bisque;
+text-align: center;
+}
+            </style>
+   
+    </head>
+
+    <body>
+        <div class="calci">
+        <h1 style="text-align: center;">CALCULATOR</h1><br><br>
+        <h2> Enter Two Numbers</h2><br>
+        <input type="number" placeholder="Enter your first number" id="num1"><br><br>
+        <input type="number" placeholder="Enter your second number" id="num2"><br><br>
+        <h2>Select Operation</h2>
+        <button onclick="fn1()">+(Add)</button>
+        <button onclick="fn2()">-(Subtract)</button>
+        <button onclick="fn3()">*(Multiply)</button>
+        <button onclick="fn4()">/(Divide)</button><br><br><br>
+
+        <h3 id="res">RESULT</h3>
+        </div>
+
+        <script>
+            function fn1() {
+                let num1= Number(document.querySelector('#num1').value);
+                let num2 = Number(document.querySelector('#num2').value);
+        
+                let  result = num1 + num2;
+                let res = document.querySelector('#res').innerHTML = result;
+                
+            }
+            function fn2() {
+                let  num1 = document.querySelector('#num1').value
+                let num2 = document.querySelector('#num2').value
+              
+                 let result = num1 - num2;
+                res = document.querySelector('#res').innerHTML = result;
+                return result;
+            }
+            function fn3() {
+                 num1 = document.querySelector('#num1').value
+                 num2= document.querySelector('#num2').value
+             
+                result = num1 * num2;
+                res = document.querySelector('#res').innerHTML = result;
+                return result;
+            }
+            function fn4() {
+                 num1 = document.querySelector('#num1').value
+                 num2 = document.querySelector('#num2').value
+              
+                result = num1 / num2;
+                res = document.querySelector('#res').innerHTML = result;
+                return result;
+            }
+
+
+        </script>
+
+    </body>
+
+    </html>
